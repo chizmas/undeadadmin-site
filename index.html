@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undead World Generator</title>
+<meta name="description" content="Free Windows world generator for 7 Days to Die. Paint biomes and terrain, place towns, POIs, roads and traders, then play or host the world.">
+<meta name="theme-color" content="#0e0b0a">
+<link rel="canonical" href="https://undeadadmin.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://undeadadmin.com/">
+<meta property="og:title" content="Undead World Generator">
+<meta property="og:description" content="Build your own 7 Days to Die world. Free download for Windows.">
+<meta property="og:image" content="https://undeadadmin.com/images/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="brand" href="#top">Undead Admin</a>
+  <nav aria-label="Main">
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+    <a href="#warning">Windows warning</a>
+    <a href="#news">What's new</a>
+  </nav>
+  <a class="btn small" data-download href="https://github.com/chizmas/Undead_World_Generator_Updates/releases/latest/download/UndeadWorldGenerator.exe">Download</a>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <picture>
+      <source media="(max-width:700px)" srcset="images/cover.jpg" width="1200" height="675">
+      <img src="images/banner.jpg" width="2000" height="719" alt="Undead World Generator: a rotting hand claws out of the ground in front of a ruined town at sunset" fetchpriority="high">
+    </picture>
+    <div class="pitch wrap">
+      <div>
+        <h1>Build your own 7 Days to Die world</h1>
+        <p class="lede">Paint the biomes. Raise the mountains. Put every town, trader and road where you want it. Then load the world in the game and try to survive it.</p>
+      </div>
+      <div class="get">
+        <a class="btn big" data-download href="https://github.com/chizmas/Undead_World_Generator_Updates/releases/latest/download/UndeadWorldGenerator.exe">Download for Windows</a>
+        <p><strong>Version <span data-version>0.6.2</span></strong>, <span data-size>69 MB</span>, free. One .exe, nothing to install.</p>
+        <p class="dim">Early access: still in development, so expect bugs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="features">
+    <div class="wrap split">
+      <figure class="map">
+        <img src="images/map-painted.jpg" width="1100" height="1100" loading="lazy" alt="Map preview with snow in the north, forest in the middle and desert in the south, crossed by rivers, roads and towns">
+        <figcaption>A hand-painted map: snow, forest and desert, with one big lake and a city beside it.</figcaption>
+      </figure>
+      <div>
+        <h2>You decide what goes where</h2>
+        <dl>
+          <dt>Biomes and terrain</dt>
+          <dd>Brush biomes on, or draw outlines and fill them. Paint mountains, hills, flat land, lakes and rivers, or start from a blank map.</dd>
+          <dt>Towns</dt>
+          <dd>Drop cities, towns, villages and hamlets. Set the size, density, max tier and exact POIs for each one.</dd>
+          <dt>POIs, traders and spawns</dt>
+          <dd>Place any POI exactly, facing the way you want. Mark zones that allow only certain POIs, cap the tier or stay empty.</dd>
+          <dt>Roads</dt>
+          <dd>Click out a route and the generator takes it around steep hills and water.</dd>
+          <dt>Your own POIs</dt>
+          <dd>Use folders of custom POIs, or anything you saved in the game's prefab editor.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="shot">
+    <img src="images/town.jpg" width="2000" height="1124" loading="lazy" alt="View from the air over a town in 7 Days to Die, with streets, houses, shops and pine trees">
+    <div class="wrap">
+      <h2>Towns worth looting</h2>
+      <p>Towns use the game's own street tiles, with a downtown in the middle and rural outskirts. Every POI that fits an area is used once before any of them repeats.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split flip">
+      <div>
+        <h2>Or let it do the work</h2>
+        <p>Pick a preset, press <kbd>F5</kbd> and see a new map in seconds. Every setting has a short explanation under it.</p>
+        <ul class="ticks">
+          <li>Presets for big cities, wilderness, wasteland, mountains and easy flat maps</li>
+          <li>Side-by-side seed comparison</li>
+          <li>Common problems caught before you generate, most with a one-click fix</li>
+          <li>Undo, autosave and crash recovery</li>
+          <li>Project files that hold a whole map, for backups or sharing</li>
+        </ul>
+        <figure class="app">
+          <img src="images/app-settings.jpg" width="1500" height="959" loading="lazy" alt="The app's Biomes settings, with layout style, center biome and region count">
+          <figcaption>Biome settings in the app, shown in version 0.6.0.</figcaption>
+        </figure>
+      </div>
+      <figure class="map">
+        <img src="images/map-generated.jpg" width="1100" height="1100" loading="lazy" alt="Map preview of an 8k world with a forest center ringed by burnt forest, desert, snow and wasteland">
+        <figcaption>A generated 8k world in the Rings layout: safest in the middle, wasteland at the edge.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band grime" id="install">
+    <div class="wrap">
+      <h2>From download to first night</h2>
+      <ol class="steps">
+        <li><h3>Download</h3><p>Put the .exe wherever you like. Your desktop is fine.</p></li>
+        <li><h3>Run it</h3><p>It finds your game, then asks for a map size and a starting style.</p></li>
+        <li><h3>Preview</h3><p>Change settings or paint the map, then press <kbd>F5</kbd>.</p></li>
+        <li><h3>Generate</h3><p>Press <kbd>F6</kbd>. An 8k world takes roughly 15 to 30 seconds.</p></li>
+        <li><h3>Play</h3><p>In the game, go to New Game, then World, and pick yours by name.</p></li>
+      </ol>
+      <div class="cols">
+        <div>
+          <h3>What you need</h3>
+          <ul>
+            <li>Windows 10 or 11, 64-bit</li>
+            <li>7 Days to Die 3.x installed</li>
+            <li>For an 8k world: about 1 GB of free memory and a few hundred MB of disk space</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Playing on a server</h3>
+          <p>In the app, choose World, then "Copy the last world to a server". Set <code>GameWorld</code> in <code>serverconfig.xml</code> to the world's name and start a new save. Players don't need a mod.</p>
+          <p>If you used custom POIs, the server and every player need those files too.</p>
+        </div>
+        <div>
+          <h3>Protect your saves</h3>
+          <p>Don't regenerate a world you already have saves on under the same name. The old save would mix both maps. The app warns you and offers a new name.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="warning">
+    <div class="wrap narrow">
+      <h2>Windows may warn you</h2>
+      <p>Windows and browsers warn about new apps that don't have a paid signing certificate and haven't been downloaded many times yet. The warning on its own doesn't mean something was found in the file.</p>
+      <details>
+        <summary>My browser held the download</summary>
+        <ul>
+          <li><strong>Edge:</strong> hover over the download, open the "..." menu and choose Keep, then Show more and Keep anyway.</li>
+          <li><strong>Chrome:</strong> open the downloads list and choose to keep the file.</li>
+          <li><strong>Firefox:</strong> open the downloads list and choose Allow download.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>I see "Windows protected your PC"</summary>
+        <p>Choose More info. Check that the app is <code>UndeadWorldGenerator.exe</code>, then choose Run anyway. "Unknown publisher" is expected.</p>
+        <p>If there is no Run anyway button, right-click the file, open Properties, tick Unblock and try again. On Windows 11, Smart App Control can block unsigned apps completely.</p>
+      </details>
+      <details>
+        <summary>Check that my file is the real one</summary>
+        <p>Open PowerShell in the folder with the download and run:</p>
+        <pre><code>Get-FileHash .\UndeadWorldGenerator.exe</code></pre>
+        <p>For version <span data-version>0.6.2</span>, the SHA-256 should be:</p>
+        <pre><code id="sha">422c6c23f4a06a4614d5fd38af53bd87e60de75de7d1acdf94fb40a87099c417</code></pre>
+        <button class="copy" id="copy" type="button">Copy SHA-256</button>
+        <p>If it doesn't match, delete the file and don't run it.</p>
+      </details>
+      <p class="dim">Only download the app from undeadadmin.com or places it links to.</p>
+    </div>
+  </section>
+
+  <section class="band ruled" id="news">
+    <div class="wrap narrow">
+      <h2>New in <span data-version>0.6.2</span></h2>
+      <div id="notes">
+        <ul>
+          <li>Towns are built from the game's own street tiles, with downtown in the middle, rural outskirts and gateways where the highways come in.</li>
+          <li>Town sizes match the game. Small hamlets are now one-tile roadside stops.</li>
+          <li>Highways are the game's width and curve smoothly. Cities get a ring road.</li>
+          <li>Wilderness POIs are spread out the way the game does it, on flat ground.</li>
+          <li>New Mods tab (experimental): use POIs and town tiles from other mods. Test a world before putting it on a server.</li>
+        </ul>
+        <p>Your old settings carry over. Choose "wipe everything" if you want the new defaults.</p>
+      </div>
+      <p>Already have the app? It checks for updates when it starts and can install them for you.</p>
+      <p><a href="https://github.com/chizmas/Undead_World_Generator_Updates/releases">All versions and release notes</a></p>
+    </div>
+  </section>
+
+  <section class="last">
+    <div class="wrap">
+      <h2>The dead are waiting</h2>
+      <a class="btn bone" data-download href="https://github.com/chizmas/Undead_World_Generator_Updates/releases/latest/download/UndeadWorldGenerator.exe">Download version <span data-version>0.6.2</span></a>
+      <p>Found a bug or have an idea? Use the Report a bug and Suggest an idea buttons at the top of the app.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Undead World Generator is an independent fan-made tool. It is not affiliated with, endorsed by or supported by The Fun Pimps. 7 Days to Die is a trademark of The Fun Pimps Entertainment LLC.</p>
+    <p>© 2026 Bailey. All rights reserved. You're welcome to use the app and the worlds you make with it, public servers included. You may not modify, decompile, repackage or re-upload the app. Please link to this page instead.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
