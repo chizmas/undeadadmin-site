@@ -46,7 +46,7 @@
       </div>
       <div class="get">
         <a class="btn big" data-download href="https://github.com/chizmas/Undead_World_Generator_Updates/releases/latest/download/UndeadWorldGenerator.exe">Download for Windows</a>
-        <p><strong>Version <span data-version>0.6.2</span></strong>, <span data-size>69 MB</span>, free. One .exe, nothing to install.</p>
+        <p><strong>Version <span data-version>0.6.3</span></strong>, <span data-size>69 MB</span>, free. One .exe, nothing to install.</p>
         <p class="dim">Early access: still in development, so expect bugs.</p>
       </div>
     </div>
@@ -97,8 +97,8 @@
           <li>Project files that hold a whole map, for backups or sharing</li>
         </ul>
         <figure class="app">
-          <img src="images/app-settings.jpg" width="1500" height="959" loading="lazy" alt="The app's Biomes settings, with layout style, center biome and region count">
-          <figcaption>Biome settings in the app, shown in version 0.6.0.</figcaption>
+          <img src="images/app-settings.jpg" width="1500" height="950" loading="lazy" alt="The app's Biomes settings, with layout style, center biome and biomes you drag into order">
+          <figcaption>Biome settings in the app. Drag the biomes to change their order.</figcaption>
         </figure>
       </div>
       <figure class="map">
@@ -130,7 +130,7 @@
         <div>
           <h3>Playing on a server</h3>
           <p>In the app, choose World, then "Copy the last world to a server". Set <code>GameWorld</code> in <code>serverconfig.xml</code> to the world's name and start a new save. Players don't need a mod.</p>
-          <p>If you used custom POIs, the server and every player need those files too.</p>
+          <p>If you used custom POIs, the app packs them into a small mod named after the world and copies it to the server too. Every player needs those files as well.</p>
         </div>
         <div>
           <h3>Protect your saves</h3>
@@ -143,7 +143,7 @@
   <section class="band" id="warning">
     <div class="wrap narrow">
       <h2>Windows may warn you</h2>
-      <p>Windows and browsers warn about new apps that don't have a paid signing certificate and haven't been downloaded many times yet. The warning on its own doesn't mean something was found in the file.</p>
+      <p>Since version 0.6.3 the app is signed with a verified certificate, so Windows can check who made it. Windows and browsers may still warn about a new version until enough people have downloaded it. The warning on its own doesn't mean something was found in the file.</p>
       <details>
         <summary>My browser held the download</summary>
         <ul>
@@ -154,15 +154,15 @@
       </details>
       <details>
         <summary>I see "Windows protected your PC"</summary>
-        <p>Choose More info. Check that the app is <code>UndeadWorldGenerator.exe</code>, then choose Run anyway. "Unknown publisher" is expected.</p>
-        <p>If there is no Run anyway button, right-click the file, open Properties, tick Unblock and try again. On Windows 11, Smart App Control can block unsigned apps completely.</p>
+        <p>Choose More info. Check that the app is <code>UndeadWorldGenerator.exe</code>, then choose Run anyway. Version 0.6.3 and newer show a publisher name. If yours says "Unknown publisher", delete it and download it again from this page.</p>
+        <p>If there is no Run anyway button, right-click the file, open Properties, tick Unblock and try again.</p>
       </details>
       <details>
         <summary>Check that my file is the real one</summary>
         <p>Open PowerShell in the folder with the download and run:</p>
         <pre><code>Get-FileHash .\UndeadWorldGenerator.exe</code></pre>
-        <p>For version <span data-version>0.6.2</span>, the SHA-256 should be:</p>
-        <pre><code id="sha">422c6c23f4a06a4614d5fd38af53bd87e60de75de7d1acdf94fb40a87099c417</code></pre>
+        <p>For version <span data-version>0.6.3</span>, the SHA-256 should be:</p>
+        <pre><code id="sha">49a81af4624f5c9e72aa11c343abb28904e677885b4ae3298701005489ef2184</code></pre>
         <button class="copy" id="copy" type="button">Copy SHA-256</button>
         <p>If it doesn't match, delete the file and don't run it.</p>
       </details>
@@ -172,16 +172,18 @@
 
   <section class="band ruled" id="news">
     <div class="wrap narrow">
-      <h2>New in <span data-version>0.6.2</span></h2>
+      <h2>New in <span data-version>0.6.3</span></h2>
       <div id="notes">
         <ul>
-          <li>Towns are built from the game's own street tiles, with downtown in the middle, rural outskirts and gateways where the highways come in.</li>
-          <li>Town sizes match the game. Small hamlets are now one-tile roadside stops.</li>
-          <li>Highways are the game's width and curve smoothly. Cities get a ring road.</li>
-          <li>Wilderness POIs are spread out the way the game does it, on flat ground.</li>
-          <li>New Mods tab (experimental): use POIs and town tiles from other mods. Test a world before putting it on a server.</li>
+          <li>New look on every tab. Buttons, boxes, lists and windows all match now, in every theme.</li>
+          <li>Set the biome order by dragging the biomes instead of typing their names.</li>
+          <li>The Towns tab opens with a simple choice: let the app place towns, or plan them yourself.</li>
+          <li>POIs from your extra prefab folders are packed with your world, so they load in game.</li>
+          <li>Custom POIs are checked first. Broken ones are left out, and the world report tells you why.</li>
+          <li>Copying a world to a server copies its POI pack too.</li>
+          <li>The app is signed, so Windows shows a real publisher name.</li>
         </ul>
-        <p>Your old settings carry over. Choose "wipe everything" if you want the new defaults.</p>
+        <p>Worlds you already made don't change. Generate them again to get the POI pack.</p>
       </div>
       <p>Already have the app? It checks for updates when it starts and can install them for you.</p>
       <p><a href="https://github.com/chizmas/Undead_World_Generator_Updates/releases">All versions and release notes</a></p>
@@ -191,7 +193,7 @@
   <section class="last">
     <div class="wrap">
       <h2>The dead are waiting</h2>
-      <a class="btn bone" data-download href="https://github.com/chizmas/Undead_World_Generator_Updates/releases/latest/download/UndeadWorldGenerator.exe">Download version <span data-version>0.6.2</span></a>
+      <a class="btn bone" data-download href="https://github.com/chizmas/Undead_World_Generator_Updates/releases/latest/download/UndeadWorldGenerator.exe">Download version <span data-version>0.6.3</span></a>
       <p>Found a bug or have an idea? Use the Report a bug and Suggest an idea buttons at the top of the app.</p>
     </div>
   </section>
