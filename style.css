@@ -59,6 +59,9 @@ h3 { font-size: 23px; letter-spacing: .01em; margin-bottom: 8px; }
 .lede { font-size: 20px; margin: 16px 0 0; }
 .get p { margin: 14px 0 0; }
 .get p + p { margin-top: 4px; }
+.get .tip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 20px; font-size: 15px; }
+.donate { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border: 2px solid var(--ember); color: var(--ember); font-weight: 700; font-size: 16px; text-decoration: none; }
+.donate:hover { background: var(--ember); color: var(--bg); }
 
 #features { background: var(--dirt), var(--soil); clip-path: var(--torn); }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
